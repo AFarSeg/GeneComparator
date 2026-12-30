@@ -16,8 +16,8 @@ Pràctica grupal final de l'assignatura **Bioinformàtica I** de la **UVic-UCC**
 - Arnau C. M.
 - Tadeen Akhfash A. A.
 
-#BLOC 1
+# BLOC 1
 
-#BLOC 2
+# BLOC 2
 
-#BLOC 3
+# BLOC 3
