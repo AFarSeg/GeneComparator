@@ -13,5 +13,5 @@ Pràctica grupal final de l'assignatura **Bioinformàtica I** de la **UVic-UCC**
 
 **Autors:**
 - Arnau F. S.
-- A
-- A
+- Arnau C. M.
+- Tadeen Akhfash A. A.
