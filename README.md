@@ -2,7 +2,7 @@
 
 ## Descripció
 
-GeneComparator és una eina desenvolupada en Python que permet comparar seqüències genètiques de diferents espècies mitjançant l'obtenció de dades nucleotídiques a través de FTP.
+GeneComparator és una eina desenvolupada en Python que permet comparar seqüències genètiques de diferents espècies mitjançant l'obtenció de dades nucleotídiques a través de calls a la API de NCBI.
 
 ## Aplicacions
 
