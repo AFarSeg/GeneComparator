@@ -240,17 +240,6 @@ def composicio_aa(proteina):
     return d_freq_aa
 
 
-
-    
-       
-
-
-
-
-
-
-
-
 m_w={"Gly":57.05,"Ala":71.08,"Ser":87.08,"Pro":97.12,"Val":99.13,
         "Thr":101.10,"Cys":103.14,"Leu":113.16,"Ile":113.16,"Asn":114.10,
         "Asp":115.09,"Gln":128.13,"Lys":128.17,"Glu":129.12,"Met":131.19,
@@ -266,34 +255,5 @@ def pes_molecular(m_w,proteina):
         count_sum.append(weight)
     pes_total=sum(count_sum)+18.02 #pes de l'aigua
     return pes_total
-
-
-
-if __name__ == "__main__": # només s'executa si corres aquest fitxer, no amb import
-    nom_fitxer=input("Introdueix el nom del fitxer:")
-    gen=llegir_fasta(nom_fitxer)
-    print("GC:", composicio_GC(gen))
-    print("GC3:", composicio_GC3(gen))
-    freqs=freq_nt(gen)
-    print("Freqüències:", freqs)
-    print("Desviació:", desviacio(freqs))
-    recompte=biaix(gen)
-    print("Codons:", recompte)
-    print("RSCU:", rscu(recompte))
-    print("ENC:", enc(recompte))
-    print("Patrons:", patrons(recompte))
-    proteina=traduir(gen)
-    print("Composició aa:", composicio_aa(proteina))
-    print("Pes molecular:", pes_molecular(m_w, proteina))
-
-
-
-
-
-
-
-
-
-
 
 
